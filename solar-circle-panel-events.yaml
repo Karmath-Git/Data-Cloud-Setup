@@ -1,0 +1,51 @@
+openapi: 3.0.3
+components:
+    schemas:
+        perforomance_summary:
+            type: object
+            properties:
+                panel_id:
+                    type: string
+                    description: Unique identifier for the panel.
+                datetime:
+                    type: string
+                    format: date-time
+                    description: Timestamp of the performance summary.
+                daily_cuff:
+                    type: number
+                    format: float
+                    description: Daily capacity utilization factor.
+        panel_readings:
+            type: object
+            properties:
+                panel_id:
+                    type: string
+                    description: Unique identifier for the panel.
+                datetime:
+                    type: string
+                    format: date-time
+                    description: Timestamp of the panel reading.
+                voltage:
+                    type: number
+                    format: float
+                    description: Voltage reading of the panel.
+                current:
+                    type: number
+                    format: float
+                    description: Current reading of the panel.
+                power:
+                    type: number
+                    format: float
+                    description: Power output of the panel.
+                temperature:
+                    type: number
+                    format: float
+                    description: Temperature of the panel in Celsius.
+                irradiance:
+                    type: number
+                    format: float
+                    description: Solar irradiance on the panel in W/m².
+                light_intensity:
+                    type: number
+                    format: float
+                    description: Light intensity in lux.
